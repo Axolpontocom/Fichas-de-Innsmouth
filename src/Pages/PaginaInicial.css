@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pagina-inicial__header {
+  background-color: #1e1e1e;
+  display: flex;
+  color: #e2ffd4;
+  justify-content: space-evenly;
+  align-items: center;
+  font-family:'smokum', verdana, sans-serif;
+  font-size: 1.5rem;
+}
+
+.pagina-inicial__section {
+    display: flex;
+    gap: 10px;
+}
+
+.pagina-inicial__button {
+    background-color: #1e1e1e;
+    color: #e2ffd4;
+    border: 2px solid #e2ffd4;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.pagina-inicial__button:hover {
+    background-color: #e2ffd4;
+    color: #1e1e1e;
+    transition: 0.3s;
+}
+
+
+.pagina-inicial__main {
+    background-color: #040c04;
+    color: #fcfffb;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+}
+
+.pagina-inicial__article {
+    background-color: #7f8666;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url(../assets/papel.jpg);
+    background-repeat: repeat;
+    background-size:auto;
+    align-items: center;
+    margin:100px;
+    width: 100%;
+}   

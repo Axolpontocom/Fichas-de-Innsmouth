@@ -1,0 +1,44 @@
+.card-personagem {
+  display: flex;
+  flex-direction: row;
+  color: #333;
+  font-family: 'Arial', sans-serif;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 90%;
+  height: 25%;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  cursor: pointer;
+}
+
+.card-personagem__imagem {
+  width: 11%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.card-personagem__button, .card-personagem__button2 {
+    background-color: #1e1e1e;
+    color: #e2ffd4;
+    border: 2px solid #e2ffd4;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.card-personagem__button:hover {
+    background-color: #e2ffd4;
+    color: #1e1e1e;
+    transition: 0.3s;
+}
+.card-personagem__button2:hover {
+    background-color: #f3571f;
+    color: #1e1e1e;
+    transition: 0.3s;
+}
