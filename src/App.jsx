@@ -1,10 +1,13 @@
 import './App.css'
-import PaginaInicial from './Pages/PaginaInicial'
+import PaginaInicial from './Pagina-Inicial/PaginaInicial'
+import Etapa1 from './criar-chr/Etapa-1'
+import Atributo from './criar-chr/Atributo'
 function App() {
 
   return (
     <>
-      <PaginaInicial />
+      <Etapa1 />
+      <div className="Noise-Overlay" aria-hidden="true" />
     </>
   )
 }

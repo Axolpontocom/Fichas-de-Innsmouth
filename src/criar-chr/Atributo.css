@@ -1,0 +1,105 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    background-color: antiquewhite;
+}
+
+.ConteinerAtr{
+    display: flex;
+    flex-direction: row;
+    width:200px ;
+    justify-content: space-between;
+    height: 150px;
+    
+   
+}
+
+.AtrCheio{
+    width: 100%;
+    height: 100%;
+    outline: 1px solid #D4AF37; 
+    outline-offset: -10px;
+}
+
+.AtrLateral{
+    width: 50%;
+    height: 100%;
+    gap: 10px;
+    
+}
+
+.AtrMeio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+    color:#F4ECD8;
+    width: 100%;
+    height: 50%;
+    border: 4px double #D4AF37;
+    background-color: #102017;   
+    outline: 1px solid #D4AF37; 
+    outline-offset: -10px;}
+
+.AtrQuinto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+    color:#F4ECD8;
+    width: 100%;
+    height: 50%;
+    background-color: #102017;
+    border: 4px double #D4AF37;
+    outline: 1px solid #D4AF37; 
+    outline-offset: -10px;}
+
+.input-Atr{
+    width: 100%;
+    height:100%;
+}
+
+.input-Atr{
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color:#F4ECD8;
+    background-color: #102017;
+    border: 4px double #D4AF37; 
+}
+
+.Select-Atr{
+    width: 100%;
+    height:100%;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color:#F4ECD8;
+    font-size: 3rem;
+    background-color: #102017;
+    border: 4px double #D4AF37; 
+}
+
+.AtrNome{
+    text-align: center;
+    margin: 5px;
+    color:#F4ECD8;
+    font-family: 'cinzel decorative';
+    background-color: #102017;
+    width: 80%;
+    height: 20%;
+    border: 4px double #D4AF37; 
+    
+
+}
+
+.input-Atr[type="number"]::-webkit-outer-spin-button,
+.input-Atr[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
