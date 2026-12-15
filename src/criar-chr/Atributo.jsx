@@ -6,6 +6,8 @@ function Atributo({
   modo,
   nome,
   valor,
+  onRolar,
+  onCompra,
   opcoes = OPCOES_QUICK_FIRE_PADRAO,
   indiceSelecionado = "",
   indicesOcupados = [],
@@ -13,6 +15,7 @@ function Atributo({
   onEscolherQuickFire,
 }) {
   let campoAtributo;
+  let botaoAtributo;
   if (modo === "manual") {
     campoAtributo = (
       <input
@@ -21,6 +24,7 @@ function Atributo({
         style={{ fontSize: "3rem" }}
         max={99}
         min={15}
+        placeholder="99"
         value={valor}   
         onChange={(e) => onChange(nome, Number(e.target.value))}
         onBlur={(e) => {
@@ -49,18 +53,60 @@ function Atributo({
         const jaGastoPorOutro =
           indicesOcupados.includes(indexStr) && indiceSelecionado !== indexStr;
         return (
-          <option key={index} value={indexStr} disabled={jaGastoPorOutro} > 
+          <option className="Option-Atr" key={index} value={indexStr} disabled={jaGastoPorOutro} > 
             {opcao}
           </option>
         );
       })}
     </select>
   );
-}
+} else if (modo === 'rolagem'){
+    botaoAtributo = (
+    <div className="rolagem-Atr">
+      <button
+        type="button"
+        className="btn-Rolar"
+        onClick={(e) => onRolar(nome)}
+      >
+        Rolar
+      </button>
+      
+    </div>
+     );
+     campoAtributo = (
+      <input
+        className="input-Atr"
+        type="number"
+        style={{ fontSize: "3rem" }}
+        max={99}
+        min={15}
+        placeholder="99"
+        value={valor}   
+      /> 
+     )
+} else {
 
+  campoAtributo = (
+      <input
+        className="input-Atr"
+        type="number"
+        style={{ fontSize: "3rem" }}
+        max={99}
+        min={15}
+        placeholder="99"
+        value={valor}   
+        onChange={(e) => onChange(nome, Number(e.target.value))}
+        onBlur={(e) =>  onCompra(nome, Number(e.target.value))}
+      />
+    );
+
+
+
+}
   return (
     <div className="main">
       <h2 className="AtrNome">{nome}</h2>
+      {botaoAtributo}
       <div className="ConteinerAtr">
         <div className="AtrCheio">{campoAtributo}</div>
         <div className="AtrLateral">

@@ -25,7 +25,7 @@ function PaginaInicial() {
            <JanelaEras isOpen={isJanelaErasOpen} onClose={() => setIsJanelaErasOpen(false)}>
             <h2>Em que era você se encontra?</h2>
             <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Era Medieval</button>
-            <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Anos 20's</button>
+          <a href='/Etapa1'> <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Anos 20's</button> </a>
             <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Era Moderna</button>
             </JanelaEras>
             <CardPersonagem></CardPersonagem>

@@ -109,7 +109,7 @@ label{
     margin: 20px;
 }
 
-.Etapa1-button{
+.Etapa1-button , .btn-Voltar, .btn-Avancar{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -123,6 +123,30 @@ label{
 
 }
 
+.btn-Voltar{
+    position:absolute;
+    top: 2%;
+    left: 6%;
+    z-index: 1;
+}
+
+.btn-Avancar{
+    position:absolute;
+    top: 2%;
+    right: 6%;
+    z-index: 1;
+}
+
+.contadorPts{
+    text-align: center;
+    margin: 5px;
+    color:#F4ECD8;
+    font-family: 'cinzel decorative';
+    background-color: #102017;
+    width: 80%;
+    height: 20%;
+    border: 4px double #D4AF37; 
+}
 
 .input-Etapa1{
     font-family: 'Playfair Display', serif;
