@@ -66,7 +66,7 @@ function Atributo({
       <button
         type="button"
         className="btn-Rolar"
-        onClick={(e) => onRolar(nome)}
+        onClick={() => onRolar(nome)}
       >
         Rolar
       </button>

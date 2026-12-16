@@ -1,0 +1,96 @@
+.Etapa2-main{
+    background-color: #102017;
+    color: #fcfffb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../Assets/pattern.png');
+    background-repeat: repeat;
+    background-size: contain;
+}
+.Etapa2-article {
+    margin: 10px;
+    position: relative;
+    background-color: #F4ECD8;
+    display: flex;
+    flex-direction: row;
+    background-repeat: repeat;
+    background-size:auto;
+    padding: 20px;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 90%;
+    height: auto;
+    
+    
+}   
+.Etapa2-article::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../Assets/pattern2.png');
+    background-repeat: repeat;
+    background-size: auto;
+    opacity: 0.1; /* Adjust the opacity as needed */
+    pointer-events: none; /* Allow clicks to pass through */
+}
+
+.Ocupacao{
+  background-color: #0D0D0D;
+  display: flex;
+  color: #F5F5F0;
+  width: 80%;
+  justify-content: center;
+  align-items: center;
+  font-family:'Cinzel Decorative', cursive;
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 0px;
+  border: 4px double #D4AF37;
+  outline: 1px solid #D4AF37;
+  outline-offset: -10px;
+    }
+
+
+ .btn-Voltar, .btn-Avancar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0D0D0D;
+    font-family: 'Playfair Display', serif;
+    color: #F5F5F0;
+    border: 2px solid #D4AF37;
+    border-radius: 0px;
+    padding: 5px 20px;
+    cursor: pointer;
+    transition: ease-in 0.3s;
+}
+
+.btn-Voltar:hover, .btn-Avancar:hover{
+    background-color: #D4AF37;
+    border: 2px solid #0D0D0D;
+    color: #0D0D0D;
+    outline: 1px solid #F5F5F0;
+    outline-offset: -5px;
+    
+
+}
+
+.btn-Voltar{
+    position:fixed;
+    top: 2%;
+    left: 1%;
+    z-index: 1;
+}
+
+.btn-Avancar{
+    position:fixed;
+    top: 2%;
+    right: 1%;
+    z-index: 1;
+}

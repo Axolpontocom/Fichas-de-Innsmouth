@@ -1,0 +1,125 @@
+.not-found {
+  position: relative;
+  display: grid;
+  min-height: 10 0vh;
+  place-items: center;
+  overflow: hidden;
+  padding: clamp(24px, 6vw, 72px);
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(35, 65, 46, 0.72), transparent 62%),
+    #102017;
+  color: #F4ECD8;
+  text-align: center;
+}
+
+.not-found::after{
+  content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../assets/pattern2.png');
+    background-repeat: repeat;
+    background-size: 70%;
+    background-position:center;
+    opacity: 0.1; /* Adjust the opacity as needed */
+    pointer-events: none; /* Allow clicks to pass through */
+}
+
+.not-found::before {
+  position: absolute;
+  inset: clamp(12px, 3vw, 36px);
+  border: 4px double #D4AF37;
+  outline: 1px solid #D4AF37;
+  outline-offset: -12px;
+  content: "";
+  pointer-events: none;
+}
+
+.not-found__content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 680px);
+  padding: clamp(36px, 8vw, 72px) 20px;
+  background: rgba(13, 13, 13, 0.72);
+  border: 4px double #D4AF37;
+  outline: 1px solid #D4AF37;
+  outline-offset: -12px;
+}
+
+.not-found__content::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../assets/Pattern3.png');
+    background-repeat: no-repeat;
+    background-size: 70%;
+    background-position:center;
+    opacity: 0.03; /* Adjust the opacity as needed */
+    pointer-events: none; /* Allow clicks to pass through */
+}
+
+.not-found__eyebrow {
+  color: #D4AF37;
+  font-family: "Cinzel Decorative", cursive;
+  font-size: clamp(0.75rem, 2vw, 1rem);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.not-found__code {
+  margin: 18px 0;
+  color: #D4AF37;
+  font-family: "Cinzel Decorative", cursive;
+  font-size: clamp(7rem, 25vw, 13rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+  text-shadow: 0 5px 24px rgba(212, 175, 55, 0.2);
+}
+
+.not-found__title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 600;
+}
+
+.not-found__message {
+  margin: 14px 0 30px;
+  color: #F5F5F0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+}
+
+.not-found__link {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border: 2px solid #D4AF37;
+  background: #0D0D0D;
+  color: #F5F5F0;
+  font-family: "Playfair Display", serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.not-found__link:hover {
+  background: #D4AF37;
+  color: #0D0D0D;
+}
+
+.not-found__link:focus-visible {
+  outline: 2px solid #F4ECD8;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .not-found__link {
+    transition: none;
+  }
+}

@@ -1,5 +1,5 @@
 import CardPersonagem from './CardPersonagem';
-import JanelaEras from '../criar-chr/Janela-Eras';
+import JanelaEras from './Janela-Eras';
 import {useState} from 'react';
 import './PaginaInicial.css';
 import { Link } from 'react-router-dom';

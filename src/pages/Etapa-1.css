@@ -6,6 +6,7 @@
     min-height: 100vh;
     margin: 0;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     background-image: url('../Assets/pattern.png');
@@ -120,6 +121,16 @@ label{
     border-radius: 0px;
     padding: 5px 20px;
     cursor: pointer;
+    transition: ease-in 0.3s;
+}
+
+.Etapa1-button:hover , .btn-Voltar:hover, .btn-Avancar:hover{
+        background-color: #D4AF37;
+        border: 2px solid #0D0D0D;
+        color: #0D0D0D;
+        outline: 1px solid #F5F5F0;
+        outline-offset: -5px;
+    
 
 }
 
@@ -162,4 +173,20 @@ label{
 .input-Etapa1[type="number"]::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
+}
+
+.Etapa1-Header{
+  background-color: #0D0D0D;
+  display: flex;
+  color: #F5F5F0;
+  width: 80%;
+  justify-content: center;
+  align-items: center;
+  font-family:'Cinzel Decorative', cursive;
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 0px;
+  border: 4px double #D4AF37;
+  outline: 1px solid #D4AF37;
+  outline-offset: -10px;
 }

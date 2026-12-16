@@ -2,8 +2,9 @@ import './App.css'
 import { useState } from 'react';
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import PaginaInicial from './Pagina-Inicial/PaginaInicial'
-import Etapa1 from './criar-chr/Etapa-1'
-import Etapa2 from './criar-chr/Etapa-2';
+import Etapa1 from './pages/Etapa-1'
+import Etapa2 from './pages/Etapa-2';
+import { NotFound } from './pages/Not-Found';
 
 const ficha_base ={
   era: "",
@@ -44,6 +45,12 @@ function App() {
   }
 
 console.log("para de olhar krl, eu tenho vergonha");
+console.log("Nome do personagem ", ficha.nome);
+console.log("Idade do personagem ", ficha.idade);
+console.log("Atributos do personagem\n ", ficha.atributos);
+console.log("Link da foto do personagem \n", ficha.foto);
+
+
   return (
     <>
     <BrowserRouter>
@@ -56,6 +63,7 @@ console.log("para de olhar krl, eu tenho vergonha");
         
         />}/>
         <Route path='/Etapa2' element={<Etapa2/>}/>
+        <Route path='*' element ={<NotFound/>}/>
       </Routes>
     </BrowserRouter>
       <div className="Noise-Overlay" aria-hidden="true" />

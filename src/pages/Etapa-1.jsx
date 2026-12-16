@@ -95,16 +95,13 @@ function handleRolagem(nomeAtributo) {
   
   const modoSor = modoAtual === "manual" ? "manual" : "rolagem";
 
-console.log("Nome do personagem ", ficha.nome);
-console.log("Idade do personagem ", ficha.idade);
-console.log("Atributos do personagem\n ", ficha.atributos);
-console.log("Link da foto do personagem \n", ficha.foto);
-
 
   return (
     <>
+     
+      
       <main className="Etapa1-main">
-        
+         <header className='Etapa1-Header'><h1> Quem é você? </h1> </header>
         <article className="Etapa1-article">
           <Link to="/"><button type="button" className="btn-Voltar">Voltar</button></Link>
           <button

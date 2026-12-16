@@ -1,0 +1,26 @@
+.main-ocupacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: auto;
+    width: 15%;
+    height: auto;
+    min-height: 100px;
+    font-family: 'Playfair Display', serif;
+    font-size: 60%;
+    color:#F4ECD8;
+    padding: 5px;
+    background-color: #102017;
+    border: 4px double #D4AF37;
+    outline: 1px solid #D4AF37; 
+    outline-offset: -10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.main-ocupacao:hover{
+    background-color:#D4AF37;
+    color: #0D0D0D;
+    border: 4px double #102017;
+    outline: 1px solid #F4ECD8; 
+}
