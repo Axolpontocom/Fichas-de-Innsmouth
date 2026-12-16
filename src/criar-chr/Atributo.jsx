@@ -84,7 +84,7 @@ function Atributo({
         value={valor}   
       /> 
      )
-} else {
+} else if (modo === 'compra') {
 
   campoAtributo = (
       <input

@@ -6,4 +6,4 @@ function Etapa2(){
     )
 }
 
-export default Etapa2;
+export default Etapa2;''

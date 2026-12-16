@@ -2,6 +2,7 @@ import CardPersonagem from './CardPersonagem';
 import JanelaEras from '../criar-chr/Janela-Eras';
 import {useState} from 'react';
 import './PaginaInicial.css';
+import { Link } from 'react-router-dom';
 
 function PaginaInicial() {
     const [isJanelaErasOpen, setIsJanelaErasOpen] = useState(false);
@@ -25,7 +26,7 @@ function PaginaInicial() {
            <JanelaEras isOpen={isJanelaErasOpen} onClose={() => setIsJanelaErasOpen(false)}>
             <h2>Em que era você se encontra?</h2>
             <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Era Medieval</button>
-          <a href='/Etapa1'> <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Anos 20's</button> </a>
+          <Link to = "/Etapa1"> <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Anos 20's</button> </Link>
             <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Era Moderna</button>
             </JanelaEras>
             <CardPersonagem></CardPersonagem>
