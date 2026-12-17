@@ -1,19 +1,20 @@
 import './App.css'
 import { useState } from 'react';
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { HashRouter, Route, Routes } from "react-router-dom";
 import PaginaInicial from './Pagina-Inicial/PaginaInicial'
 import Etapa1 from './pages/Etapa-1'
 import Etapa2 from './pages/Etapa-2';
 import { NotFound } from './pages/Not-Found';
+import avatarDefault from './assets/Avatar-Default.avif';
 
-const ficha_base ={
+const ficha_base = {
   era: "",
-  nome:"",
+  nome: "",
   idade: "",
-  nascimento:"",
-  residencia:"",
-  foto:"./src/assets/Avatar-Default.avif",
-  modoAtributo:"manual",
+  nascimento: "",
+  residencia: "",
+  foto: avatarDefault,
+  modoAtributo: "manual",
   atributos: {
     FOR: "",
     CON: "",
@@ -27,45 +28,35 @@ const ficha_base ={
   }
 }
 
-
 function App() {
   const [ficha, setFicha] = useState(ficha_base);
-  
 
   function atualizarFicha(campo, valor) {
     setFicha((prev) => ({
       ...prev, [campo]: valor,
     }))
   }
-  
-  function atualizarAtributo(atributo, novoValor){
+
+  function atualizarAtributo(atributo, novoValor) {
     setFicha((prev) => ({
-      ...prev, atributos:{...prev.atributos, [atributo]: novoValor,},
+      ...prev, atributos: { ...prev.atributos, [atributo]: novoValor },
     }))
   }
 
-console.log("para de olhar krl, eu tenho vergonha");
-console.log("Nome do personagem ", ficha.nome);
-console.log("Idade do personagem ", ficha.idade);
-console.log("Atributos do personagem\n ", ficha.atributos);
-console.log("Link da foto do personagem \n", ficha.foto);
-
-
   return (
     <>
-    <BrowserRouter>
-      <Routes>
-        <Route path='/' element={<PaginaInicial/>}/>
-        <Route path='/Etapa1' element={<Etapa1
-          ficha = {ficha}
-          onAtualizarFicha = {atualizarFicha}
-          onAtualizarAtributo = {atualizarAtributo}
-        
-        />}/>
-        <Route path='/Etapa2' element={<Etapa2/>}/>
-        <Route path='*' element ={<NotFound/>}/>
-      </Routes>
-    </BrowserRouter>
+      <HashRouter>
+        <Routes>
+          <Route path='/' element={<PaginaInicial />} />
+          <Route path='/Etapa1' element={<Etapa1
+            ficha={ficha}
+            onAtualizarFicha={atualizarFicha}
+            onAtualizarAtributo={atualizarAtributo}
+          />} />
+          <Route path='/Etapa2' element={<Etapa2 />} />
+          <Route path='*' element={<NotFound />} />
+        </Routes>
+      </HashRouter>
       <div className="Noise-Overlay" aria-hidden="true" />
     </>
   )
