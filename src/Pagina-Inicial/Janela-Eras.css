@@ -13,17 +13,29 @@
     border-radius: 8px;
     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
     display: flex;
-    flex-direction: column;
+    flex-direction: column  ;
     align-items: center;
     justify-content: space-evenly;
     width: auto;
     height: auto;
     min-width: 400px;
+    max-width: 800px;
     min-height: 300px;
     gap: 20px;
+    padding: 10px;
     border: 4px double #D4AF37;
     outline: 1px solid #D4AF37;
     outline-offset: -10px;
+}
+
+.Janela-baixo{
+    display: flex;
+    flex-direction: row;    
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    gap: 30px;
+    margin: 20px;
 }
 
 .janela-eras__content h2 {
@@ -55,6 +67,17 @@
     color: #D4AF37;
     border: 4px double #D4AF37;
     padding: 2.5px 5px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.btn-Escolher-Ocupacao{
+    background-color: #0D0D0D;
+    font-family: 'Playfair Display', serif;
+    color: #F5F5F0;
+    border: 4px double #D4AF37;
+    padding: 5px 5px;
+    margin: 10px;
     font-size: 1.5rem;
     cursor: pointer;
 }

@@ -53,7 +53,9 @@ function App() {
             onAtualizarFicha={atualizarFicha}
             onAtualizarAtributo={atualizarAtributo}
           />} />
-          <Route path='/Etapa2' element={<Etapa2 />} />
+          <Route path='/Etapa2' element={<Etapa2 
+          ficha={ficha}
+          onAtualizarFicha={atualizarFicha}/>} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </HashRouter>

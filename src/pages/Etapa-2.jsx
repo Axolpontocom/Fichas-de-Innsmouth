@@ -1,11 +1,51 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import './Etapa-2.css'
 import { useState } from 'react';
-import JanelaEras from '../Pagina-Inicial/Janela-Eras';
+import {JanelaOcupacao} from '../Pagina-Inicial/Janela-Eras';
 import Ocupacao from './Ocupacao';
-function Etapa2(){
-        const [isJanelaErasOpen, setIsJanelaErasOpen] = useState(false);
+import Ocupacoes from './Ocupacoes.json';
+function Etapa2({ficha, onAtualizarFicha}){
+        const [OcupacaoEscolhida, setOcupacaoEscolhida] = useState(null);
+        const navigate = useNavigate();
+
+    function handleConfirmarOcupacao(ocupacao){
+        onAtualizarFicha?.("ocupacao", ocupacao.nome);
+        onAtualizarFicha?.("pontosOcupacao", totalPts ?? 0);
+        setOcupacaoEscolhida(null)
+        navigate("/Etapa3");
+    }
     
+    function num(valor){
+        const n = Number(valor);
+        return Number.isFinite(n) ? n : 0;
+    }
+
+    function edu2MaisMaiorAtributo(atributos, alternativas) {
+        const maiorAtributo = Math.max(
+            ...alternativas.map((atributo) => num(atributos?.[atributo]))
+        );
+        return num(atributos?.EDU) * 2 + maiorAtributo * 2;
+    }
+
+    const formulas = {
+        edu4: (atributos) => num(atributos?.EDU) * 4,
+        edu2ApaDesFor: (atributos) => edu2MaisMaiorAtributo(atributos, ["APA", "DES", "FOR"]),
+        edu2PodDes: (atributos) => edu2MaisMaiorAtributo(atributos, ["POD", "DES"]),
+        edu2DesFor: (atributos) => edu2MaisMaiorAtributo(atributos, ["DES", "FOR"]),
+        edu2ApaPod: (atributos) => edu2MaisMaiorAtributo(atributos, ["APA", "POD"]),
+        edu2DesPod: (atributos) => edu2MaisMaiorAtributo(atributos, ["DES", "POD"]),
+        edu2Des: (atributos) => num(atributos?.EDU) * 2 + num(atributos?.DES) * 2,
+        edu2Apa: (atributos) => num(atributos?.EDU) * 2 + num(atributos?.APA) * 2,
+    };
+
+    function calcularPontosOcupacao(ocupacao, atributos) {
+        if (!ocupacao) return null;
+        const formula = formulas[ocupacao.calculo];
+        if (!formula) return 0;
+        return formula(atributos);
+        }
+
+    const totalPts = calcularPontosOcupacao(OcupacaoEscolhida, ficha?.atributos);    
     return(
         <>
         
@@ -14,36 +54,21 @@ function Etapa2(){
                 <Link to ="/Etapa1"><button type="button" className="btn-Voltar">Voltar</button></Link>
                 <Link to ="/Etapa3"><button type="button" className="btn-Avancar">Avançar</button></Link>
             <article className='Etapa2-article'>
-                <JanelaEras isOpen={isJanelaErasOpen} onClose={() => setIsJanelaErasOpen(false)}>Muita aura?</JanelaEras>
-                <Ocupacao ocupacao = "Advogado" onClick ={() => setIsJanelaErasOpen(true)} > </Ocupacao>
-                <Ocupacao ocupacao = "Andarilho "onClick ={() => setIsJanelaErasOpen(true)} > </Ocupacao>
-                <Ocupacao ocupacao = "Antiquário " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Arqueólogo " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Artista " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Atleta " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Autor "onClick ={() => setIsJanelaErasOpen(true)} > </Ocupacao>
-                <Ocupacao ocupacao = "Bibliotecário " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Clero, Membro do" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Criminoso " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Detetive Particular" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Diletante " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Engenheiro " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Escritor / Roteirista" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Explorador" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Fanático  " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Fazendeiro " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Investigador de Polícia" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Jornalista " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Médico " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Músico " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Ocultista " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Oficial de Polícia" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Oficial Militar" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Parapsicólogo" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Piloto" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Professor Universitário" onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
-                <Ocupacao ocupacao = "Soldado " onClick ={() => setIsJanelaErasOpen(true)}> </Ocupacao>
+                <JanelaOcupacao 
+                ocupacao={OcupacaoEscolhida} 
+                onClose={() => setOcupacaoEscolhida(null)}
+                onConfirmar={handleConfirmarOcupacao}
+                totalPts = {totalPts}   >
                 
+                </JanelaOcupacao>
+
+                {Ocupacoes.map((item) => (
+                     <Ocupacao 
+                     key={item.id ?? item.nome} 
+                     ocupacao = {item.nome} 
+                     onClick ={() => setOcupacaoEscolhida(item)}> 
+                     </Ocupacao>
+                ))}
                 
             </article>
 

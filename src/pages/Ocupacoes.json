@@ -1,0 +1,274 @@
+[
+  {
+    "id": "advogado",
+    "nome": "Advogado",
+    "descricao": "Conhece leis, contratos, tribunais e brechas burocráticas.",
+    "credito": "30-80",
+    "Pts":"EDU x 4",
+    "calculo":"edu4",
+    "pericias": [
+      "Contabilidade, Direito, Psicologia, Usar Bibliotecas, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e outras duas perícias."
+      
+    ]
+  },
+  {
+    "id": "andarilho",
+    "nome": "Andarilho",
+    "credito": "0-5",
+    "Pts": "EDU x 2 + APA x 2, DES x 2 ou FOR x 2",
+    "calculo": "edu2ApaDesFor",
+    "pericias": [
+      "Escalar, Escutar, Furtividade, Navegação, Saltar, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e outras duas perícias."
+    ]
+  },
+  {
+    "id": "antiquario",
+    "nome": "Antiquário",
+    "credito": "30-70",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Arte/Ofício (qualquer um), Avaliação, Encontrar, História, Outra Língua, Usar Bibliotecas, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e mais uma perícia qualquer."
+    ]
+  },
+  {
+    "id": "artista",
+    "nome": "Artista",
+    "credito": "9-50",
+    "Pts": "EDU x 2 + POD x 2 ou DES x 2",
+    "calculo": "edu2PodDes",
+    "pericias": [
+      "Arte/Ofício (qualquer um), Encontrar, História ou Mundo Natural, Outra Língua, Psicologia, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e outras duas perícias."
+    ]
+  },
+  {
+    "id": "atleta",
+    "nome": "Atleta",
+    "credito": "9-70",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Arremessar, Cavalgar, Escalar, Lutar (Briga), Natação, Saltar, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e mais uma perícia qualquer."
+    ]
+  },
+  {
+    "id": "bibliotecario",
+    "nome": "Bibliotecário",
+    "credito": "9-35",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Contabilidade, Língua Nativa, Outra Língua, Usar Bibliotecas e outras quatro perícias quaisquer como especialidades pessoais ou tópicos de leitura especializados."
+    ]
+  },
+  {
+    "id": "clero-membro-do",
+    "nome": "Clero, Membro do",
+    "credito": "9-60",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Contabilidade, Escutar, História, Outra Língua, Psicologia, Usar Bibliotecas, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "criminoso",
+    "nome": "Criminoso",
+    "credito": "5-65",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Encontrar, Furtividade, Psicologia, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e mais quatro especialidades entre Armas de Fogo, Avaliação, Chaveiro, Consertos Mecânicos, Disfarce, Lutar e Prestidigitação."
+    ]
+  },
+  {
+    "id": "detetive-particular",
+    "nome": "Detetive Particular",
+    "credito": "9-30",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Arte/Ofício (Fotografia), Direito, Disfarce, Encontrar, Psicologia, Usar Bibliotecas, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e uma outra perícia qualquer (ex.: Armas de Fogo, Chaveiro, Usar Computadores)."
+    ]
+  },
+  {
+    "id": "diletante",
+    "nome": "Diletante",
+    "credito": "50-99",
+    "Pts": "EDU x 2 + APA x 2 ou POD x 2",
+    "calculo": "edu2ApaPod",
+    "pericias": [
+      "Armas de Fogo, Arte/Ofício (qualquer um), Cavalgar, Outra Língua, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão), uma outra qualquer e mais uma perícia qualquer."
+    ]
+  },
+  {
+    "id": "engenheiro",
+    "nome": "Engenheiro",
+    "credito": "30-60",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Arte/Ofício (Desenho Técnico), Consertos Elétricos, Ciência (Engenharia), Ciência (Física), Consertos Mecânicos, Operar Maquinaria Pesada, Usar Bibliotecas e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "escritor",
+    "nome": "Escritor",
+    "credito": "9-30",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Arte (Literatura), História, Língua Nativa, Mundo Natural ou Ocultismo, Outra Língua, Psicologia, Usar Bibliotecas e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "fanatico",
+    "nome": "Fanático",
+    "credito": "0-30",
+    "Pts": "EDU x 2 + APA x 2 ou POD x 2",
+    "calculo": "edu2ApaPod",
+    "pericias": [
+      "Furtividade, História, Psicologia, duas perícias interpessoais (Charme, Intimidação, Lábia ou Persuasão) e três outras perícias."
+    ]
+  },
+  {
+    "id": "fazendeiro",
+    "nome": "Fazendeiro",
+    "credito": "9-30",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Arte/Ofício (Trabalho de Fazenda), Consertos Mecânicos, Dirigir Automóveis (ou Carroça), Mundo Natural, Operar Maquinaria Pesada, Rastrear, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "investigador-de-policia",
+    "nome": "Investigador de Polícia",
+    "credito": "20-50",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Arte/Ofício (Atuar) ou Disfarce, Armas de Fogo, Direito, Escutar, Psicologia, Encontrar, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "jornalista",
+    "nome": "Jornalista",
+    "credito": "9-30",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Arte/Ofício (Arte ou Fotografia), História, Língua Nativa, Psicologia, Usar Bibliotecas, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e quaisquer outras duas perícias."
+    ]
+  },
+  {
+    "id": "medico",
+    "nome": "Médico",
+    "credito": "30-80",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Ciência (Biologia), Ciência (Farmácia), Medicina, Outra Língua (Latim), Primeiros Socorros, Psicologia e duas outras perícias como especialidades acadêmicas ou pessoais (ex.: um psiquiatra pode escolher Psicanálise)."
+    ]
+  },
+  {
+    "id": "missionario",
+    "nome": "Missionário",
+    "credito": "0-30",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Arte/Ofício (qualquer um), Consertos Mecânicos, Medicina, Mundo Natural, Primeiros Socorros, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e duas outras perícias."
+    ]
+  },
+  {
+    "id": "musico",
+    "nome": "Músico",
+    "credito": "9-30",
+    "Pts": "EDU x 2 + DES x 2 ou POD x 2",
+    "calculo": "edu2DesPod",
+    "pericias": [
+      "Arte/Ofício (Instrumento), Escutar, Psicologia, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e quatro outras perícias."
+    ]
+  },
+  {
+    "id": "oficial-de-policia",
+    "nome": "Oficial de Polícia",
+    "credito": "9-30",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Armas de Fogo, Direito, Encontrar, Lutar (Briga), Primeiros Socorros, Psicologia, uma perícia interpessoal (Charme, Intimidação, Lábia ou Persuasão) e uma das seguintes como especialidade pessoal: Cavalgar ou Dirigir Automóveis."
+    ]
+  },
+  {
+    "id": "oficial-militar",
+    "nome": "Oficial Militar",
+    "credito": "20-70",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Armas de Fogo, Contabilidade, Navegação, Psicologia, Sobrevivência, duas perícias interpessoais (Charme, Intimidação, Lábia ou Persuasão) e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "parapsicologo",
+    "nome": "Parapsicólogo",
+    "credito": "9-30",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Antropologia, Arte/Ofício (Fotografia), História, Usar Bibliotecas, Ocultismo, Outra Língua, Psicologia e uma outra perícia qualquer."
+    ]
+  },
+  {
+    "id": "piloto",
+    "nome": "Piloto",
+    "credito": "20-70",
+    "Pts": "EDU x 2 + DES x 2",
+    "calculo": "edu2Des",
+    "pericias": [
+      "Ciência (Astronomia), Consertos Elétricos, Consertos Mecânicos, Navegação, Operar Maquinaria Pesada, Pilotar (Aeronave) e duas outras perícias."
+    ]
+  },
+  {
+    "id": "professor",
+    "nome": "Professor",
+    "credito": "20-70",
+    "Pts": "EDU x 4",
+    "calculo": "edu4",
+    "pericias": [
+      "Língua Nativa, Outra Língua, Psicologia, Usar Bibliotecas e outras quatro perícias como especialidades acadêmicas ou pessoais."
+    ]
+  },
+  {
+    "id": "profissional-de-entretenimento",
+    "nome": "Profissional de Entretenimento",
+    "credito": "9-70",
+    "Pts": "EDU x 2 + APA x 2",
+    "calculo": "edu2Apa",
+    "pericias": [
+      "Arte/Ofício (Atuar), Disfarce, Escutar, Psicologia, duas perícias interpessoais (Charme, Intimidação, Lábia ou Persuasão) e duas outras perícias."
+    ]
+  },
+  {
+    "id": "soldado",
+    "nome": "Soldado",
+    "credito": "9-30",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Armas de Fogo, Escalar ou Natação, Esquivar, Furtividade, Lutar, Sobrevivência e duas entre as seguintes: Consertos Mecânicos, Outra Língua ou Primeiros Socorros."
+    ]
+  },
+  {
+    "id": "tribal",
+    "nome": "Tribal",
+    "credito": "0-15",
+    "Pts": "EDU x 2 + DES x 2 ou FOR x 2",
+    "calculo": "edu2DesFor",
+    "pericias": [
+      "Arremessar ou Lutar, Encontrar, Escalar, Escutar, Mundo Natural, Natação, Ocultismo e Sobrevivência (qualquer uma)."
+    ]
+  }
+]
