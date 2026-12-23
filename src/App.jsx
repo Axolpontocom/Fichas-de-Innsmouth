@@ -11,6 +11,7 @@ const ficha_base = {
   era: "",
   nome: "",
   idade: "",
+  ocupacao:"",
   nascimento: "",
   residencia: "",
   foto: avatarDefault,
@@ -42,12 +43,14 @@ function App() {
       ...prev, atributos: { ...prev.atributos, [atributo]: novoValor },
     }))
   }
-
+    console.log(ficha);
   return (
     <>
       <HashRouter>
         <Routes>
-          <Route path='/' element={<PaginaInicial />} />
+          <Route path='/' element={<PaginaInicial
+            ficha={ficha}
+            onAtualizarFicha={atualizarFicha} />} />
           <Route path='/Etapa1' element={<Etapa1
             ficha={ficha}
             onAtualizarFicha={atualizarFicha}

@@ -4,7 +4,7 @@ import {useState} from 'react';
 import './PaginaInicial.css';
 import { Link } from 'react-router-dom';
 
-function PaginaInicial() {
+function PaginaInicial({onAtualizarFicha, ficha}) {
     const [isJanelaErasOpen, setIsJanelaErasOpen] = useState(false);
     return (
      <>
@@ -25,8 +25,8 @@ function PaginaInicial() {
         <article className="pagina-inicial__article">
            <JanelaEras isOpen={isJanelaErasOpen} onClose={() => setIsJanelaErasOpen(false)}>
             <h2>Em que era você se encontra?</h2>
-            <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Era Medieval</button>
-          <Link to = "/Etapa1"> <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Anos 20's</button> </Link>
+            <button className="pagina-inicial__button" onClick={(e) => setIsJanelaErasOpen(false)}>Era Medieval</button>
+          <Link to = "/Etapa1"> <button value={"anos 20's"} className="pagina-inicial__button" onClick={() => {setIsJanelaErasOpen(false); onAtualizarFicha("era","Anos 20's");}}>Anos 20's</button> </Link>
             <button className="pagina-inicial__button" onClick={() => setIsJanelaErasOpen(false)}>Era Moderna</button>
             </JanelaEras>
             <CardPersonagem></CardPersonagem>

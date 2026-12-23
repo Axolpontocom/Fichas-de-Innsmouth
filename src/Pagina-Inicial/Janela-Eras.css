@@ -81,3 +81,14 @@
     font-size: 1.5rem;
     cursor: pointer;
 }
+
+.Text-overlay{
+    position: inherit;
+    bottom: 10px;
+    left: 10px;
+    text-align: justify;
+    width: 20%;
+    background-color: #0D0D0D;
+    border: 4px double #D4AF37;
+    padding: 10px;
+}   

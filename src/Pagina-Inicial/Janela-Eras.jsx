@@ -30,7 +30,7 @@ function JanelaOcupacao({ onConfirmar, onClose, ocupacao, totalPts}){
     
     return(
     <div className="janela-eras__overlay" onClick={onClose} >
-            
+            <p className='Text-overlay'>Os calculos que você pode escolher o atributo, sempre consideram o maior valor automaticamente</p>
         <div className="janela-eras__content" onClick={(e) => e.stopPropagation()}>
             <h1>{ocupacao.nome}</h1>
             <h3>Nivel de credito: {ocupacao.credito}</h3>
